@@ -1,0 +1,50 @@
+plugins {
+    id 'java'
+    id("io.spring.dependency-management") version "1.1.7"
+    id 'org.springframework.boot' version '4.1.0-M2'
+}
+
+group = 'ru.andrey_pavlenok'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+/*
+* Spring
+*/
+dependencies {
+    implementation group: 'org.springframework.boot', name: 'spring-boot-starter-web'
+    implementation group: 'org.springframework.boot', name: 'spring-boot-starter-data-jpa' //java-persistence-api
+
+}
+/*
+* Other
+*/
+dependencies {
+    implementation group: 'org.postgresql', name: 'postgresql', version: '42.7.10'
+}
+
+/*
+* Lombok
+*/
+dependencies {
+    compileOnly 'org.projectlombok:lombok:1.18.44'
+    testCompileOnly 'org.projectlombok:lombok:1.18.44'
+    annotationProcessor 'org.projectlombok:lombok:1.18.44'
+    testAnnotationProcessor 'org.projectlombok:lombok:1.18.44'
+}
+
+/*
+* Tests
+*/
+
+dependencies {
+    testImplementation platform('org.junit:junit-bom:5.10.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+test {
+    useJUnitPlatform()
+}

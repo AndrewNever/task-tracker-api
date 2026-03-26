@@ -1,0 +1,52 @@
+Project
+    -Name
+    -Created at
+    -Task states...
+
+Task state
+    -Name
+    -Created at
+    -Ordinal  (позиция внутри остальных task states)
+    -Task list....
+Task
+    -Name
+    -Created at
+    -Description (full text)
+
+
+DB
+    -id (long)
+    -name (string)
+    -createdAt (time)
+    -taskStates (TaskState[] array)
+
+TaskState
+    -id(long)
+    -name (string)
+    -ordinal(long)
+    -createdAt(time)
+    -tasks(Task[] array)
+Task
+    -id (long)
+    -name (string)
+    description(string)
+    createdAt(time)
+
+
+*DB/API Realisation*
+    -DB Entities
+    -DB Entity management
+    -REST API (business logic layer)
+
+ProjectController
+    -Получать проекты
+    -Создавать проект
+    -Редактировать проект
+    -Удалять проект
+
+Post - Обычно отвечает за создание чего-либо/запуск какой-то логики
+Get - Обычно отвечает за получение какой-то информации
+Put - Обычно отвечает за полную замену объекта
+Patch - Обычно отвечает за обновление объекта/запуск какой-то логики
+Delete - Обычно отвечает за удаление объекта
+
